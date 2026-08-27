@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situação Problema</title>
+     <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Tabela com  mesclagem</h2>
+    <table>
+        <thead>
+            <th>Categoria</th>
+            <th>Recurso tecnico</th>
+            <th>Plano Bronze</th>
+            <th>Plano Silver</th>
+            <th>Plano Gold</th>
+            <th>Atendimento</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="4">Infraestrutura</td>
+                <td>vCPUs</td>
+                <td>1 vCPU </td>
+                <td>2 vCPUs</td>
+                <td>4 vCPUs</td>
+                <td rowspan="2">Suporte Básico (Bronze/Silver) </td>
+            </tr>
+
+            <tr>
+                <td>Memoria Ram</td>
+                <td>2 GB</td>
+                <td>4 GB</td>
+                <td>8 GB</td>
+            </tr>
+
+            <tr>
+                <td>Espaço SSD </td>
+                <td>20 GB</td>
+                <td>50 GB</td>
+                <td>100 GB</td>
+                <td rowspan="5">Suporte VIP (Gold) 24/7</td>
+            </tr>
+
+            <tr>
+                <td>Banda Mensal </td>
+                <td>1TB</td>
+                <td colspan="2">Ilimitada para Silver e Gold </td>
+            </tr>
+
+            <tr>
+                <td rowspan="3">Segurança</td>
+                <td>SLL protegido</td>
+                <td colspan="3">Grátis para todos os planos </td>
+            </tr>
+
+            <tr>
+                 <td>Backup Diário</td>
+                <td>Não incluso </td>
+                <td>Adicional R$10/mês </td>
+                <td>Incluso no plano </td>
+            </tr>
+           
+            <tr>
+                <td>Proteção DDoS </td>
+                <td>Proteção Básica </td>
+                <td colspan="2">Proteção Avançada Corporativa</td>
+            </tr>
+
+            <tr>
+                <td rowspan="2">Finançeiro</td>
+                <td>Preço Mensal </td>
+                <td>R$ 29,00 / mês </td>
+                <td>R$ 59,00 / mês </td>
+                <td>R$ 99,00 / mês</td>
+                <td rowspan="2">Gerente de Conta Exclusivo</td>
+            </tr>
+
+            <tr>
+                <td>Desconto Anual </td>
+                <td colspan="3">15% de Desconto Pagamento Anual</td>
+            </tr>
+
+            <tr>
+                <td rowspan="1" colspan="2">Totais Estimados Custo Total Anual </td>
+                <td>R$ 295,80  </td>
+                <td>R$ 601,80  </td>
+                <td>R$ 1.009,80 </td>
+                <td rowspan="1">Incluso no Contrato </td>
+            </tr>
+
+         
+               
+               
+        </tbody>
+
+    </table>  
+</body>
+</html>
